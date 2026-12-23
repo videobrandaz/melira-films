@@ -1,0 +1,4 @@
+* -text
+*.m4s -diff -delta
+*.mp4 -diff -delta
+*.ts -diff -delta
